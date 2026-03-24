@@ -12,4 +12,5 @@ cmsDriver.py mc_2024 \
 --fileout file:nano.root \
 --geometry DB:Extended \
 --no_exec -n -1 \
+--nStreams 1 --nThreads 4 \
 --step NANO:@JME
